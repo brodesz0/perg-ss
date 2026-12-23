@@ -1,0 +1,1 @@
+{"name": "Pergæss", "short_name": "Pergæss", "lang": "hu", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0a1214", "theme_color": "#0a1214", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
